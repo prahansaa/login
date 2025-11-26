@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(rgb(155, 245, 12), rgb(185, 84, 21));
+    height: 100vh;
+
+}
+
+.card-body img {
+    height: auto;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.form-input {
+    border-radius: 0px;
+    border: none;
+    border-bottom: 1px solid white;
+    padding: 5px 25px;
+    background: transparent !important;
+    color: white !important;
+}
+
+.form-check-label {
+    color: white;
+}
+
+.checked:focus {
+    box-shadow: none;
+    border: none;
+}
+
+.input-group-text {
+    background: transparent;
+    border: none;
+    color: white;
+    position: relative;
+    left: 25px;
+}
+
+input::placeholder {
+    color: white !important;
+}
+
+.form-input:focus,
+.input-group:focus {
+    box-shadow: none !important;
+    border-bottom: 1px solid white;
+}
+
+.form-display {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* position and flex used together */
+/* form-display and forgot-password classes what to use padding or margin ? */
+/* little movement on hovering on button Y */
+
+.forget-password a {
+    text-decoration: none;
+    color: white;
+}
+
+.card {
+    background: transparent;
+    border: none;
+    /* width: 50%; */
+}
+
+.form-btn {
+    width: 90%;
+    background-color: rgb(154, 187, 199);
+    color: white;
+    border-radius: 0px;
+    border: 1px solid transparent;
+    padding: 5px 0px;
+    margin-top: 5px;
+}
+
+.form-btn:hover {
+    background: transparent;
+    color: skyblue;
+    border: 1px solid skyblue;
+}
